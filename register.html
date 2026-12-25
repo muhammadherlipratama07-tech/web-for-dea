@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17112a">
+  <title>Mulai Perayaan — Nada untukmu</title>
+  <link rel="stylesheet" href="hiasan.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="auth-page" data-page="auth">
+  <main class="auth-layout">
+    <section class="auth-intro">
+      <a class="brand" href="register.html" aria-label="Nada untukmu, halaman awal">
+        <span class="brand-mark" aria-hidden="true">♫</span>
+        <span>Nada untukmu</span>
+      </a>
+      <div class="intro-copy">
+        <p class="eyebrow">SEBUAH PERAYAAN KECIL</p>
+        <h1>Hari ini,<br>semua nada<br>untuk <span>kamu.</span></h1>
+        <p class="intro-text">Simpan ucapan, kenangan, dan lagu-lagu manis dalam satu tempat istimewa.</p>
+      </div>
+      <div class="music-decoration" aria-hidden="true">
+        <span>♪</span><span>♫</span><span>♬</span><span>♪</span><span>♫</span>
+      </div>
+      <p class="intro-foot">Dibuat dengan hati, khusus untuk hari spesialmu.</p>
+    </section>
+
+    <section class="auth-panel" aria-labelledby="auth-title">
+      <div class="auth-card">
+        <div class="auth-heading">
+          <p class="eyebrow" id="auth-eyebrow">SELAMAT DATANG</p>
+          <h2 id="auth-title">Buat akunmu</h2>
+          <p id="auth-description">Daftar dulu untuk membuka kejutan kecil ini.</p>
+        </div>
+
+        <form id="auth-form" novalidate>
+          <label class="field-label" for="username">Nama akun</label>
+          <input id="username" name="username" type="text" autocomplete="username" placeholder="Contoh: nadia" minlength="3" maxlength="24" required>
+
+          <label class="field-label" for="password">Kata sandi</label>
+          <div class="password-field">
+            <input id="password" name="password" type="password" autocomplete="new-password" placeholder="Minimal 6 karakter" minlength="6" required>
+            <button class="password-toggle" id="password-toggle" type="button" aria-label="Tampilkan kata sandi" aria-pressed="false">
+              <svg class="eye-open" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+              <svg class="eye-closed" viewBox="0 0 24 24" fill="none" aria-hidden="true" hidden><path d="m3 3 18 18M10.6 10.6a2 2 0 0 0 2.8 2.8M9.9 5.2A10.8 10.8 0 0 1 12 5c6.4 0 10 7 10 7a15 15 0 0 1-3.2 3.9M6.2 6.3C3.5 8.1 2 12 2 12s3.6 7 10 7c1 0 1.9-.2 2.8-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          <button class="button button-primary button-full" id="auth-submit" type="submit">Buat akun <span aria-hidden="true">→</span></button>
+        </form>
+
+        <p class="auth-switch" id="auth-switch">Sudah punya akun? <button type="button" id="switch-mode">Masuk di sini</button></p>
+        <button class="auth-reset-button" id="reset-account" type="button" hidden>Nama akun tersimpan keliru? Atur ulang akun</button>
+        <p class="privacy-note"><span aria-hidden="true">✦</span> Akun dan foto tersimpan di browser ini.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

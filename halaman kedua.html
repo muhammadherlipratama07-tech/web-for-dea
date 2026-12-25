@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17112a">
+  <title>Galeri Kenangan — Nada untukmu</title>
+  <link rel="stylesheet" href="hiasan.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="site-page" data-page="gallery">
+  <header class="site-header">
+    <a class="brand" href="utama.html"><span class="brand-mark" aria-hidden="true">♫</span><span>Nada untukmu</span></a>
+    <nav class="site-nav" aria-label="Navigasi utama">
+      <a class="nav-link" href="utama.html">Ucapan</a>
+      <a class="nav-link active" href="halaman%20kedua.html">Galeri foto</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button music-toggle" type="button" data-music-toggle aria-pressed="false"><span aria-hidden="true">♫</span><span class="music-label">Putar musik</span></button>
+      <button class="text-button" type="button" data-logout>Keluar</button>
+    </div>
+  </header>
+
+  <main class="gallery-main">
+    <section class="gallery-heading">
+      <div>
+        <p class="eyebrow">POTRET-POTRET KECIL, CERITA BESAR</p>
+        <h1>Kenangan dalam <span>bingkai.</span></h1>
+        <p class="gallery-description">Enam kenangan pilihan tersimpan dalam bingkai untuk merayakan hari istimewa ini.</p>
+      </div>
+      <div class="gallery-count"><span aria-hidden="true">✦</span><strong id="photo-count">6</strong><span>kenangan</span></div>
+    </section>
+
+    <article class="birthday-letter" aria-labelledby="birthday-letter-title">
+      <p class="letter-eyebrow">SEBUAH SURAT UNTUKMU</p>
+      <h2 id="birthday-letter-title">Kepada Kamu, yang Hari Ini Bertambah Usia</h2>
+      <p class="letter-opening">Selamat ulang tahun, kamu.</p>
+      <p>Hari ini, semesta seperti punya alasan lebih untuk tersenyum. Sebab, seseorang yang pernah menjadi bagian dari cerita dunia, kembali merayakan hari ketika ia pertama kali hadir di dalamnya.</p>
+      <p>Aku tidak tahu harus menghadiahkan apa kepadamu. Sebab, rasanya doa saja masih terlalu sederhana untuk seseorang sepertimu.</p>
+      <p>Maka, izinkan aku menitipkan beberapa harapan pada langit.</p>
+      <p>Semoga langkahmu selalu menemukan jalan, bahkan ketika dunia terasa begitu panjang. Semoga segala yang kau semogakan perlahan menemukan jalannya untuk menjadi kenyataan. Dan semoga hatimu tetap menjadi rumah yang hangat, meski sesekali kehidupan datang membawa hujan.</p>
+      <p>Jangan terlalu keras kepada dirimu sendiri, ya. Tidak semua hal harus selesai hari ini. Tidak semua impian harus tercapai dalam satu malam. Kau boleh berjalan perlahan, sebab hidup bukan perlombaan yang harus selalu dimenangkan.</p>
+      <p>Oh, iya, satu hal lagi.</p>
+      <p>Kalau nanti usiamu semakin bertambah, jangan lupa bahagia. Jangan sampai sibuk menjadi dewasa hingga lupa menikmati hal-hal kecil yang membuatmu merasa hidup.</p>
+      <p>Aku tidak akan menjanjikan bahwa hari-harimu akan selalu indah. Namun, aku berharap, di antara hari-hari yang melelahkan, akan selalu ada alasan kecil yang membuatmu kembali tersenyum.</p>
+      <p>Selamat bertambah usia.</p>
+      <p>Tetaplah menjadi kamu, dengan segala cerita, tawa, dan sedikit keras kepalamu itu.</p>
+      <p>Sebab, dunia sudah cukup ramai dengan orang-orang yang berusaha menjadi orang lain. Akan jauh lebih indah jika kamu tetap menjadi dirimu sendiri.</p>
+      <p>Dan jika waktu boleh kuminta satu hal, semoga ia tidak terlalu cepat mengubah segala hal baik yang ada dalam dirimu.</p>
+    </article>
+
+    <section class="photo-section" aria-label="Galeri foto">
+      <div class="photo-grid" id="photo-grid" aria-live="polite"></div>
+    </section>
+    <a class="back-link" href="utama.html"><span aria-hidden="true">←</span> Kembali ke kartu ucapan</a>
+  </main>
+  <footer class="site-footer">Satu kenangan, satu nada, tak terhitung banyaknya senyum.</footer>
+</body>
+</html>

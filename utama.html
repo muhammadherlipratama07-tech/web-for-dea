@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17112a">
+  <title>Selamat Ulang Tahun — Nada untukmu</title>
+  <link rel="stylesheet" href="hiasan.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="site-page" data-page="home">
+  <header class="site-header">
+    <a class="brand" href="utama.html"><span class="brand-mark" aria-hidden="true">♫</span><span>Nada untukmu</span></a>
+    <nav class="site-nav" aria-label="Navigasi utama">
+      <a class="nav-link active" href="utama.html">Ucapan</a>
+      <a class="nav-link" href="halaman%20kedua.html">Galeri foto</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button music-toggle" type="button" data-music-toggle aria-pressed="false"><span aria-hidden="true">♫</span><span class="music-label">Putar musik</span></button>
+      <button class="text-button" type="button" data-logout>Keluar</button>
+    </div>
+  </header>
+
+  <main class="home-main">
+    <section class="birthday-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">HARI YANG PALING DINANTI</p>
+        <h1>Selamat ulang tahun,<br><span id="welcome-name">bintang hari ini</span> <span class="hero-sparkle" aria-hidden="true">✦</span></h1>
+        <p class="hero-subtitle">Semoga setiap harimu punya irama yang indah.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="hero-orbit orbit-one"></span><span class="hero-orbit orbit-two"></span>
+        <span class="hero-note note-one">♪</span><span class="hero-note note-two">♫</span>
+        <div class="record"><div class="record-center"><span>♪</span></div></div>
+        <span class="hero-star star-one">✦</span><span class="hero-star star-two">✧</span>
+      </div>
+    </section>
+
+    <section class="greeting-section" aria-labelledby="greeting-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">DENGARKAN DENGAN HATI</p><h2 id="greeting-title">Sebuah kartu untukmu</h2></div>
+        <p class="swipe-hint"><span aria-hidden="true">↔</span> Geser untuk membaca</p>
+      </div>
+
+      <div class="carousel-shell">
+        <button class="carousel-arrow arrow-left" type="button" aria-label="Ucapan sebelumnya" data-slide-prev>←</button>
+        <div class="greeting-track" id="greeting-track" aria-live="polite">
+          <article class="greeting-card card-peach is-active" data-slide>
+            <span class="card-number">01 / 03</span>
+            <span class="card-deco" aria-hidden="true">♫</span>
+            <p class="card-kicker">UNTUK HARI ISTIMEWA</p>
+            <h3>Hari ini panggungnya milikmu.</h3>
+            <p class="card-message">Semoga tawa mengisi setiap jeda dan kebahagiaan menjadi lagu yang terus terulang. Selamat bertambah usia!</p>
+            <span class="card-signature">Dengan sayang, <span>♡</span></span>
+          </article>
+          <article class="greeting-card card-lilac" data-slide aria-hidden="true">
+            <span class="card-number">02 / 03</span>
+            <span class="card-deco" aria-hidden="true">♪</span>
+            <p class="card-kicker">SEIRAMA DENGAN MIMPI</p>
+            <h3>Semoga semua harapan menemukan jalannya.</h3>
+            <p class="card-message">Teruslah tumbuh dengan caramu sendiri. Dunia terasa lebih hangat karena ada kamu di dalamnya.</p>
+            <span class="card-signature">Satu lagu, banyak kenangan <span>✦</span></span>
+          </article>
+          <article class="greeting-card card-blue" data-slide aria-hidden="true">
+            <span class="card-number">03 / 03</span>
+            <span class="card-deco" aria-hidden="true">♬</span>
+            <p class="card-kicker">PUTAR TERUS LAGU BAHAGIAMU</p>
+            <h3>Babak baru, irama yang lebih indah.</h3>
+            <p class="card-message">Terima kasih sudah menjadi dirimu. Semoga tahun ini penuh kejutan manis, pelukan hangat, dan cerita seru.</p>
+            <span class="card-signature">Selamat ulang tahun! <span>♫</span></span>
+          </article>
+        </div>
+        <button class="carousel-arrow arrow-right" type="button" aria-label="Ucapan berikutnya" data-slide-next>→</button>
+      </div>
+      <div class="carousel-footer">
+        <div class="carousel-dots" id="carousel-dots" aria-label="Pilih kartu ucapan"></div>
+        <a class="button button-outline" href="halaman%20kedua.html">Lihat kenangan <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">Dibuat dengan <span aria-label="cinta">♥</span> dan sedikit melodi.</footer>
+</body>
+</html>
